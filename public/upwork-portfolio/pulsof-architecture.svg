@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#FAFAFA"/>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#E2E8F0"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="80" y="84" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="1.5">FRONTEND ARCHITECTURE · TECCLAS, INC (2022–2023)</text>
+  <text x="80" y="132" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700">Pulsof — Rewards &amp; Analytics Web Platform</text>
+  <text x="80" y="168" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19">Frontend Lead: modular React architecture, Redux state flow, Jest CI workflows &amp; developer mentoring</text>
+  <line x1="80" y1="196" x2="1520" y2="196" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Section: Application Architecture -->
+  <rect x="80" y="230" width="1440" height="270" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="110" y="264" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1">APPLICATION LAYER · REACT + TYPESCRIPT</text>
+
+  <rect x="110" y="292" width="390" height="174" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="132" y="328" fill="#0F172A" font-family="-apple-system, sans-serif" font-size="19" font-weight="600">Feature Modules</text>
+  <text x="132" y="360" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">• Rewards catalog &amp; point rules</text>
+  <text x="132" y="388" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">• Redemption &amp; user analytics</text>
+  <text x="132" y="416" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">• Shared UI primitives (SOLID)</text>
+
+  <line x1="500" y1="379" x2="578" y2="379" stroke="#64748B" stroke-width="1.5"/>
+  <polygon points="574,374 584,379 574,384" fill="#64748B"/>
+
+  <rect x="586" y="292" width="410" height="174" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="608" y="328" fill="#0F172A" font-family="-apple-system, sans-serif" font-size="19" font-weight="600">State Management</text>
+  <text x="608" y="360" fill="#475569" font-family="ui-monospace, Menlo, monospace" font-size="14">Redux · Context API · useReducer</text>
+  <text x="608" y="392" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">Predictable state transitions across</text>
+  <text x="608" y="418" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">multi-step reward workflows</text>
+
+  <line x1="996" y1="379" x2="1074" y2="379" stroke="#64748B" stroke-width="1.5"/>
+  <polygon points="1070,374 1080,379 1070,384" fill="#64748B"/>
+
+  <rect x="1082" y="292" width="408" height="174" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1104" y="328" fill="#0F172A" font-family="-apple-system, sans-serif" font-size="19" font-weight="600">RESTful API Layer</text>
+  <text x="1104" y="360" fill="#475569" font-family="ui-monospace, Menlo, monospace" font-size="14">Typed HTTP clients &amp; DTO mapping</text>
+  <text x="1104" y="392" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">Normalized error handling and</text>
+  <text x="1104" y="418" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">decoupled service boundaries</text>
+
+  <!-- Bottom Section: Engineering Pipeline & Leadership -->
+  <rect x="80" y="532" width="1440" height="220" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <text x="110" y="566" fill="#B45309" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1">DELIVERY PIPELINE &amp; FRONTEND LEADERSHIP</text>
+
+  <rect x="110" y="594" width="310" height="126" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.5"/>
+  <text x="132" y="630" fill="#92400E" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">1. FEATURE BRANCH</text>
+  <text x="132" y="662" fill="#1E293B" font-family="-apple-system, sans-serif" font-size="16">Component spec + TypeScript</text>
+  <text x="132" y="688" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">Built to team conventions</text>
+
+  <line x1="420" y1="657" x2="468" y2="657" stroke="#B45309" stroke-width="1.5"/>
+  <polygon points="464,652 474,657 464,662" fill="#B45309"/>
+
+  <rect x="476" y="594" width="310" height="126" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="498" y="630" fill="#0F172A" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">2. JEST UNIT TESTS</text>
+  <text x="498" y="662" fill="#1E293B" font-family="-apple-system, sans-serif" font-size="16">Automated Jest CI workflow</text>
+  <text x="498" y="688" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">Validates business logic pre-merge</text>
+
+  <line x1="786" y1="657" x2="834" y2="657" stroke="#B45309" stroke-width="1.5"/>
+  <polygon points="830,652 840,657 830,662" fill="#B45309"/>
+
+  <rect x="842" y="594" width="310" height="126" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="864" y="630" fill="#0F172A" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">3. REVIEW &amp; MENTORING</text>
+  <text x="864" y="662" fill="#1E293B" font-family="-apple-system, sans-serif" font-size="16">Onboarding new developers</text>
+  <text x="864" y="688" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">Code quality &amp; architecture reviews</text>
+
+  <line x1="1152" y1="657" x2="1200" y2="657" stroke="#B45309" stroke-width="1.5"/>
+  <polygon points="1196,652 1206,657 1196,662" fill="#B45309"/>
+
+  <rect x="1208" y="594" width="282" height="126" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1230" y="630" fill="#0F172A" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">4. PRODUCTION</text>
+  <text x="1230" y="662" fill="#1E293B" font-family="-apple-system, sans-serif" font-size="16">Reliable releases</text>
+  <text x="1230" y="688" fill="#475569" font-family="-apple-system, sans-serif" font-size="15">Maintainable long-term</text>
+
+  <!-- Bottom Strip -->
+  <rect x="80" y="786" width="1440" height="86" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="110" y="822" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">STACK</text>
+  <text x="110" y="852" fill="#0F172A" font-family="-apple-system, sans-serif" font-size="18" font-weight="600">React.js · TypeScript · Redux · Context API · RESTful API · Jest</text>
+  <text x="1490" y="840" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="end">Proprietary UI omitted per NDA</text>
+
+  <!-- Footer -->
+  <text x="80" y="928" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="14">Jonathan Jaimes — Senior Frontend &amp; React Native Developer</text>
+  <text x="1520" y="928" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="end">jonathan.dev</text>
+</svg>

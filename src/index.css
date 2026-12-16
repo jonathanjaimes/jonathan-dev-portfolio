@@ -1,0 +1,292 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ */
+/* Design tokens                                                       */
+/* ------------------------------------------------------------------ */
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-ink-950: #05080f;
+  --color-ink-900: #0b1020;
+  --color-ink-850: #0f1428;
+  --color-ink-800: #151a2e;
+  --color-ink-700: #1e2540;
+  --color-ink-600: #2c3557;
+
+  --color-mist-100: #eef2ff;
+  --color-mist-300: #c3cbe8;
+  --color-mist-400: #97a2c7;
+  --color-mist-500: #6f7ba6;
+
+  --color-react-400: #61dafb;
+  --color-react-500: #22b8e6;
+  --color-violet-accent: #a855f7;
+  --color-lime-accent: #a3e635;
+
+  --radius-card: 1rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                                */
+/* ------------------------------------------------------------------ */
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink-950 text-mist-300 font-sans antialiased;
+    background-image:
+      radial-gradient(900px 500px at 12% -10%, rgba(97, 218, 251, 0.16), transparent 60%),
+      radial-gradient(800px 500px at 88% 0%, rgba(168, 85, 247, 0.14), transparent 55%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgba(97, 218, 251, 0.28);
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-react-400;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-mist-100 font-semibold tracking-tight;
+  }
+
+  a {
+    @apply transition-colors;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Componentes                                                         */
+/* ------------------------------------------------------------------ */
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .surface {
+    @apply rounded-2xl border border-white/8 bg-white/4 backdrop-blur-sm;
+  }
+
+  .surface-hover {
+    @apply transition duration-200 hover:-translate-y-0.5 hover:border-react-400/40 hover:bg-white/6;
+  }
+
+  .card {
+    @apply rounded-2xl border border-white/8 bg-white/4 p-6 backdrop-blur-sm;
+  }
+
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-react-400 px-4 py-2.5 text-sm font-semibold text-ink-950 transition hover:bg-react-500 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-ghost {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-white/12 px-4 py-2.5 text-sm font-semibold text-mist-100 transition hover:border-react-400/50 hover:bg-white/6 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-subtle {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-mist-300 transition hover:bg-white/6 hover:text-mist-100 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-xs font-medium text-mist-300;
+  }
+
+  .chip {
+    @apply inline-flex cursor-pointer items-center rounded-full border px-3 py-1.5 text-xs font-medium transition;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-white/12 bg-ink-900/70 px-3.5 py-2.5 text-sm text-mist-100 placeholder:text-mist-500 transition focus:border-react-400/60 focus:outline-none disabled:opacity-60;
+  }
+
+  .label {
+    @apply mb-1.5 block text-xs font-semibold tracking-wide text-mist-400 uppercase;
+  }
+
+  .field-error {
+    @apply mt-1.5 text-xs font-medium text-rose-400;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold tracking-[0.18em] text-react-400 uppercase;
+  }
+
+  .link-underline {
+    @apply text-react-400 underline decoration-react-400/40 underline-offset-4 hover:decoration-react-400;
+  }
+
+  /* Portadas generadas por gradiente: no dependen de assets externos. */
+  .cover {
+    @apply relative flex items-center justify-center overflow-hidden rounded-2xl;
+  }
+
+  .cover-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+    background-size: 28px 28px;
+    opacity: 0.35;
+  }
+
+  .skeleton {
+    @apply animate-pulse rounded-xl bg-white/6;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Markdown (tutoriales, blog, casos de estudio)                       */
+/* ------------------------------------------------------------------ */
+
+@layer components {
+  .prose-rn {
+    @apply max-w-none text-[0.95rem] leading-7 text-mist-300;
+  }
+
+  .prose-rn > * + * {
+    @apply mt-4;
+  }
+
+  .prose-rn h2 {
+    @apply mt-10 mb-3 scroll-mt-24 text-xl font-semibold text-mist-100;
+  }
+
+  .prose-rn h3 {
+    @apply mt-8 mb-2 text-lg font-semibold text-mist-100;
+  }
+
+  .prose-rn h4 {
+    @apply mt-6 mb-2 text-base font-semibold text-mist-100;
+  }
+
+  .prose-rn p {
+    @apply text-mist-300;
+  }
+
+  .prose-rn strong {
+    @apply font-semibold text-mist-100;
+  }
+
+  .prose-rn em {
+    @apply text-mist-300 italic;
+  }
+
+  .prose-rn ul {
+    @apply list-disc space-y-1.5 pl-5;
+  }
+
+  .prose-rn ol {
+    @apply list-decimal space-y-1.5 pl-5;
+  }
+
+  .prose-rn li::marker {
+    @apply text-react-400;
+  }
+
+  .prose-rn blockquote {
+    @apply rounded-r-xl border-l-4 border-react-400/60 bg-white/4 py-3 pr-4 pl-4 text-mist-300 italic;
+  }
+
+  .prose-rn hr {
+    @apply my-8 border-white/10;
+  }
+
+  .prose-rn a {
+    @apply text-react-400 underline decoration-react-400/40 underline-offset-4 hover:decoration-react-400;
+  }
+
+  .prose-rn code {
+    @apply rounded-md border border-white/10 bg-ink-800 px-1.5 py-0.5 font-mono text-[0.82em] text-react-400;
+  }
+
+  .prose-rn pre {
+    @apply overflow-x-auto rounded-xl border border-white/10 bg-ink-900 p-4 text-[0.82rem] leading-6;
+  }
+
+  .prose-rn pre code {
+    @apply border-0 bg-transparent p-0 text-mist-100;
+  }
+
+  .prose-rn table {
+    @apply w-full border-collapse overflow-hidden rounded-xl text-sm;
+  }
+
+  .prose-rn th {
+    @apply border-b border-white/12 bg-white/6 px-3 py-2 text-left font-semibold text-mist-100;
+  }
+
+  .prose-rn td {
+    @apply border-b border-white/8 px-3 py-2 align-top;
+  }
+
+  .prose-rn input[type='checkbox'] {
+    @apply mr-2 accent-react-400;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Animaciones                                                         */
+/* ------------------------------------------------------------------ */
+
+@layer utilities {
+  .animate-rise {
+    animation: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .animate-marquee {
+    animation: marquee 32s linear infinite;
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
