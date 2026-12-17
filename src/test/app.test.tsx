@@ -19,13 +19,6 @@ describe('Navegación y rutas', () => {
     expect(screen.getByText(/Proyectos en producción/i)).toBeInTheDocument();
   });
 
-  it('redirige /dashboard a /login cuando no hay sesión', async () => {
-    renderAt('/dashboard');
-
-    expect(await screen.findByRole('heading', { name: /entra a tu dashboard/i }, wait)).toBeInTheDocument();
-    expect(window.location.pathname).toBe('/login');
-  });
-
   it('renderiza la portada de 404 en una ruta desconocida', async () => {
     renderAt('/ruta-que-no-existe');
 
@@ -52,57 +45,9 @@ describe('Listado de proyectos', () => {
   });
 });
 
-describe('Login y área privada', () => {
-  it('permite entrar con una cuenta de demostración y ver el dashboard', async () => {
-    const user = userEvent.setup();
-    renderAt('/login');
-
-    await user.click(await screen.findByRole('button', { name: /demo@jonathan\.dev/i }, wait));
-    await user.click(screen.getByRole('button', { name: /^entrar$/i }));
-
-    expect(await screen.findByText('Lecciones completadas', undefined, wait)).toBeInTheDocument();
-    expect(window.location.pathname).toBe('/dashboard');
-    expect(screen.getAllByText(/Plan Pro/i).length).toBeGreaterThan(0);
-  });
-
-  it('muestra un error legible con credenciales incorrectas', async () => {
-    const user = userEvent.setup();
-    renderAt('/login');
-
-    await user.type(screen.getByLabelText(/^correo electrónico$/i), 'demo@jonathan.dev');
-    await user.type(screen.getByLabelText(/^contraseña$/i), 'incorrecta');
-    await user.click(screen.getByRole('button', { name: /^entrar$/i }));
-
-    const alerts = await screen.findAllByRole('alert', undefined, wait);
-    expect(alerts.some((alert) => /credenciales incorrectas/i.test(alert.textContent ?? ''))).toBe(true);
-    expect(window.location.pathname).toBe('/login');
-  });
-});
-
-describe('Contenido premium', () => {
-  it('muestra el muro de pago en un tutorial premium sin sesión', async () => {
+describe('Tutoriales abiertos', () => {
+  it('muestra el contenido completo del tutorial sin muro de pago', async () => {
     renderAt('/tutoriales/turbomodule-desde-cero');
-
-    expect(await screen.findByText(/aquí se corta la vista previa/i, undefined, wait)).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /ver planes/i })).toBeInTheDocument();
-  });
-
-  it('muestra el tutorial completo para una sesión Pro', async () => {
-    const user = userEvent.setup();
-    renderAt('/login');
-
-    await user.click(await screen.findByRole('button', { name: /demo@jonathan\.dev/i }, wait));
-    await user.click(screen.getByRole('button', { name: /^entrar$/i }));
-    await screen.findByText('Lecciones completadas', undefined, wait);
-
-    await user.click(screen.getAllByRole('link', { name: 'Tutoriales' })[0]);
-    await user.click(
-      await screen.findByRole(
-        'link',
-        { name: /tu primer turbomodule desde cero/i },
-        wait,
-      ),
-    );
 
     expect(await screen.findByText(/los errores que vas a cometer/i, undefined, wait)).toBeInTheDocument();
     expect(screen.queryByText(/aquí se corta la vista previa/i)).not.toBeInTheDocument();

@@ -18,12 +18,6 @@ const levels = [
   { value: 'avanzado', label: 'Avanzado' },
 ];
 
-const access = [
-  { value: 'todos', label: 'Todo el contenido' },
-  { value: 'gratis', label: 'Solo gratuitos' },
-  { value: 'premium', label: 'Solo premium' },
-];
-
 const sorts = [
   { value: 'recent', label: 'Más recientes' },
   { value: 'popular', label: 'Más vistos' },
@@ -35,7 +29,6 @@ export function TutorialsPage() {
 
   const [search, setSearch] = useState('');
   const [level, setLevel] = useState('todos');
-  const [plan, setPlan] = useState<string>('todos');
   const [tag, setTag] = useState<string | null>(null);
   const [sort, setSort] = useState('recent');
   const [page, setPage] = useState(1);
@@ -48,7 +41,6 @@ export function TutorialsPage() {
         {
           q,
           level,
-          plan: plan as 'todos' | 'gratis' | 'premium',
           tag: tag ?? undefined,
           sort: sort as 'recent' | 'popular' | 'az',
           page,
@@ -56,7 +48,7 @@ export function TutorialsPage() {
         },
         signal,
       ),
-    [q, level, plan, tag, sort, page],
+    [q, level, tag, sort, page],
   );
 
   function reset<T>(setter: (value: T) => void) {
@@ -69,13 +61,12 @@ export function TutorialsPage() {
   function clearFilters() {
     setSearch('');
     setLevel('todos');
-    setPlan('todos');
     setTag(null);
     setSort('recent');
     setPage(1);
   }
 
-  const hasFilters = Boolean(search) || level !== 'todos' || plan !== 'todos' || Boolean(tag);
+  const hasFilters = Boolean(search) || level !== 'todos' || Boolean(tag);
 
   return (
     <div className="shell py-14">
@@ -87,7 +78,7 @@ export function TutorialsPage() {
       />
 
       <div className="mt-10 flex flex-col gap-5">
-        <div className="grid gap-4 sm:grid-cols-[1.6fr_1fr_1fr_1fr]">
+        <div className="grid gap-4 sm:grid-cols-[1.6fr_1fr_1fr]">
           <SearchInput
             id="tutorials-search"
             value={search}
@@ -96,14 +87,6 @@ export function TutorialsPage() {
             label="Buscar tutoriales"
           />
           <Select id="tutorials-level" label="Nivel" value={level} onChange={reset(setLevel)} options={levels} hideLabel />
-          <Select
-            id="tutorials-access"
-            label="Acceso"
-            value={plan}
-            onChange={reset(setPlan)}
-            options={access}
-            hideLabel
-          />
           <Select id="tutorials-sort" label="Orden" value={sort} onChange={reset(setSort)} options={sorts} hideLabel />
         </div>
 

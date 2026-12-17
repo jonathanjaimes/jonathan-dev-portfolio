@@ -97,14 +97,14 @@ export function HomePage() {
           </div>
 
           <div className="animate-rise">
-            <div className="surface overflow-hidden">
-              <div className="flex items-center gap-2 border-b border-white/8 px-4 py-3">
-                <span className="size-2.5 rounded-full bg-rose-400/70" aria-hidden="true" />
-                <span className="size-2.5 rounded-full bg-amber-400/70" aria-hidden="true" />
-                <span className="size-2.5 rounded-full bg-emerald-400/70" aria-hidden="true" />
-                <span className="ml-2 font-mono text-xs text-mist-500">useCheckout.ts</span>
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-950 text-slate-100 shadow-sm">
+              <div className="flex items-center gap-2 border-b border-slate-800 px-4 py-3">
+                <span className="size-2.5 rounded-full bg-slate-700" aria-hidden="true" />
+                <span className="size-2.5 rounded-full bg-slate-700" aria-hidden="true" />
+                <span className="size-2.5 rounded-full bg-slate-700" aria-hidden="true" />
+                <span className="ml-2 font-mono text-xs text-slate-400">useCheckout.ts</span>
               </div>
-              <pre className="overflow-x-auto p-5 font-mono text-[0.78rem] leading-6 text-mist-300">
+              <pre className="overflow-x-auto p-5 font-mono text-[0.78rem] leading-6 text-slate-200">
                 <code>{heroSnippet}</code>
               </pre>
             </div>
@@ -126,7 +126,7 @@ export function HomePage() {
       </section>
 
       {/* ------------------------------ Stack ------------------------------- */}
-      <section className="border-y border-white/8 bg-white/[0.02] py-6" aria-label="Tecnologías">
+      <section className="border-y border-slate-200 bg-slate-50/60 py-6" aria-label="Tecnologías">
         <div className="flex overflow-hidden">
           <ul className="flex animate-marquee gap-10 pr-10 font-mono text-sm whitespace-nowrap text-mist-500">
             {[...profile.skillGroups.flatMap((group) => group.items.map((item) => item.name)), 'React Native', 'TypeScript', 'Reanimated 3', 'Expo EAS'].map(
@@ -175,15 +175,18 @@ export function HomePage() {
       </section>
 
       {/* ---------------------------- Tutoriales ---------------------------- */}
-      <section className="border-y border-white/8 bg-white/[0.02] py-20">
+      <section className="border-y border-slate-200 bg-slate-50/60 py-20">
         <div className="shell">
           <SectionHeading
-            eyebrow="Contenido propio"
-            title="Tutoriales que escribo para no repetirme"
-            description="Guías largas, con código de producción y benchmarks reproducibles. Algunos son exclusivos para suscriptores."
+            eyebrow={t('Contenido propio', 'Technical writing')}
+            title={t('Tutoriales que escribo para no repetirme', 'Guides written from production code')}
+            description={t(
+              'Guías largas, con código de producción y benchmarks reproducibles, abiertas para toda la comunidad.',
+              'In-depth guides with production patterns, benchmarks, and practical architecture notes.',
+            )}
             action={
               <Link to="/tutoriales" className="btn-ghost">
-                Ver todos
+                {t('Ver todos', 'View all')}
               </Link>
             }
           />
@@ -231,7 +234,7 @@ export function HomePage() {
       </section>
 
       {/* --------------------------- Testimonios ---------------------------- */}
-      <section className="border-y border-white/8 bg-white/[0.02] py-20">
+      <section className="border-y border-slate-200 bg-slate-50/60 py-20">
         <div className="shell">
           <SectionHeading
             eyebrow="Testimonios"
@@ -243,7 +246,7 @@ export function HomePage() {
             {profile.testimonials.map((testimonial) => (
               <li key={testimonial.id} className="surface flex flex-col p-6">
                 <p className="flex-1 text-sm leading-7 text-mist-300 italic">“{testimonial.quote}”</p>
-                <div className="mt-6 flex items-center gap-3 border-t border-white/8 pt-5">
+                <div className="mt-6 flex items-center gap-3 border-t border-slate-200 pt-5">
                   <Avatar initials={testimonial.avatarInitials} />
                   <div>
                     <p className="text-sm font-semibold text-mist-100">{testimonial.author}</p>
@@ -260,32 +263,29 @@ export function HomePage() {
 
       {/* ------------------------------- CTA -------------------------------- */}
       <section className="shell py-20">
-        <div className="surface relative overflow-hidden p-10 text-center sm:p-14">
-          <div
-            className="pointer-events-none absolute inset-0 opacity-40"
-            style={{
-              backgroundImage:
-                'radial-gradient(600px 220px at 50% 0%, rgba(97,218,251,0.22), transparent 70%)',
-            }}
-            aria-hidden="true"
-          />
-          <div className="relative">
-            <p className="eyebrow">Área de suscriptores</p>
-            <h2 className="mt-4 text-2xl sm:text-4xl">
-              Cursos, plantillas y sesiones en directo
-            </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-mist-400 sm:text-base">
-              El plan Pro desbloquea todos los tutoriales premium, los starter kits listos para
-              producción y una sesión mensual de preguntas y respuestas. Cancela cuando quieras.
-            </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Link to="/precios" className="btn-primary">
-                Ver planes
-              </Link>
-              <Link to="/login" className="btn-ghost">
-                Ya soy suscriptor
-              </Link>
-            </div>
+        <div className="surface p-10 text-center sm:p-14">
+          <p className="eyebrow">{t('Disponibilidad', 'Availability')}</p>
+          <h2 className="mt-4 text-2xl sm:text-4xl">
+            {t('¿Tienes una app o plataforma en React / React Native?', 'Building a React or React Native product?')}
+          </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-mist-400 sm:text-base">
+            {t(
+              'Disponible para proyectos freelance y colaboraciones a largo plazo con foco en arquitectura limpia, rendimiento y pruebas automatizadas.',
+              'Available for freelance contracts and long-term collaborations focused on clean architecture, performance, and automated testing.',
+            )}
+          </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <a
+              href="https://www.upwork.com/freelancers/~01baaaf5ea00d70988"
+              target="_blank"
+              rel="noreferrer noopener"
+              className="btn-primary"
+            >
+              {t('Contratar en Upwork', 'Hire me on Upwork')}
+            </a>
+            <Link to="/contacto" className="btn-ghost">
+              {t('Enviar mensaje', 'Send a message')}
+            </Link>
           </div>
         </div>
       </section>

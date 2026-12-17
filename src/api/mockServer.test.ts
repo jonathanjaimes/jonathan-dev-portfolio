@@ -76,29 +76,9 @@ describe('API mock · proyectos', () => {
   });
 });
 
-describe('API mock · contenido premium', () => {
-  it('recorta el cuerpo de un tutorial premium para el plan Free', async () => {
-    const free = await call<{ locked: boolean; body: string }>(
-      'GET',
-      '/tutorials/turbomodule-desde-cero',
-      { token: freeToken },
-    );
-    const pro = await call<{ locked: boolean; body: string }>(
-      'GET',
-      '/tutorials/turbomodule-desde-cero',
-      { token: proToken },
-    );
-
-    expect(free.locked).toBe(true);
-    expect(free.body).toContain('Este tutorial es **premium**');
-    expect(free.body.length).toBeLessThan(pro.body.length / 2);
-    expect(free.body).not.toContain('Codegen lee este archivo');
-  });
-
-  it('entrega el tutorial completo al plan Pro', async () => {
-    const detail = await call<{ locked: boolean; body: string }>('GET', '/tutorials/turbomodule-desde-cero', {
-      token: proToken,
-    });
+describe('API mock · tutoriales abiertos', () => {
+  it('entrega el tutorial completo sin requerir sesión ni suscripción', async () => {
+    const detail = await call<{ locked: boolean; body: string }>('GET', '/tutorials/turbomodule-desde-cero');
     expect(detail.locked).toBe(false);
     expect(detail.body).toContain('Codegen');
   });

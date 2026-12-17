@@ -44,7 +44,7 @@ export function FilterChip({ active, onClick, children, count }: FilterChipProps
         'chip',
         active
           ? 'border-react-400/60 bg-react-400/15 text-react-400'
-          : 'border-white/12 text-mist-400 hover:border-white/25 hover:text-mist-100',
+          : 'border-slate-200 text-slate-600 hover:border-slate-300 hover:text-slate-900',
       )}
     >
       {children}
@@ -72,7 +72,7 @@ export function LevelBadge({ level }: { level: string }) {
 /* ------------------------------ Plan badge ----------------------------- */
 
 const planStyles: Record<string, string> = {
-  free: 'border-white/15 bg-white/5 text-mist-300',
+  free: 'border-slate-200 bg-slate-50 text-slate-700',
   pro: 'border-react-400/40 bg-react-400/12 text-react-400',
   team: 'border-violet-accent/40 bg-violet-accent/12 text-violet-300',
 };
@@ -110,7 +110,7 @@ export function ProgressBar({
         </div>
       )}
       <div
-        className="h-1.5 w-full overflow-hidden rounded-full bg-white/8"
+        className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200"
         role="progressbar"
         aria-valuenow={percent}
         aria-valuemin={0}

@@ -21,7 +21,7 @@ export function ProjectCard({ project }: { project: ProjectListItem }) {
           <span className="text-mist-500">
             {project.year} · {project.client}
           </span>
-          <span className="badge border-white/12 text-mist-400">{statusLabels[project.status]}</span>
+          <span className="badge border-slate-200 text-slate-600">{statusLabels[project.status]}</span>
         </div>
 
         <h3 className="mt-3 text-lg">

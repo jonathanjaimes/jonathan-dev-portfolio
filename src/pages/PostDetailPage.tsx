@@ -70,11 +70,11 @@ export function PostDetailPage() {
           </div>
         </header>
 
-        <hr className="my-10 border-white/10" />
+        <hr className="my-10 border-slate-200" />
 
         <MarkdownContent content={post.body} />
 
-        <footer className="mt-12 flex flex-col gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
+        <footer className="mt-12 flex flex-col gap-6 border-t border-slate-200 pt-8 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
             <span
               className="grid size-10 place-items-center rounded-full bg-gradient-to-br from-react-400 to-violet-accent text-sm font-bold text-ink-950"

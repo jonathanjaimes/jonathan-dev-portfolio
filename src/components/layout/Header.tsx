@@ -1,8 +1,6 @@
 import { useEffect, useState } from 'react';
-import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { Avatar } from '@/components/ui/Badges';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { cx } from '@/lib/cx';
-import { useAuth } from '@/features/auth/useAuth';
 import { useLocale } from '@/features/i18n/LocaleContext';
 
 const navigation = [
@@ -15,11 +13,9 @@ const navigation = [
 ];
 
 export function Header() {
-  const { isAuthenticated, user, logout } = useAuth();
   const { locale, toggleLocale, t } = useLocale();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const navigate = useNavigate();
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -32,22 +28,17 @@ export function Header() {
   // Cierra el menú móvil al cambiar de ruta
   useEffect(() => setOpen(false), [pathname]);
 
-  async function handleLogout() {
-    await logout();
-    navigate('/');
-  }
-
   return (
     <header
       className={cx(
         'sticky top-0 z-50 border-b transition-colors',
-        scrolled ? 'border-white/10 bg-ink-950/85 backdrop-blur-lg' : 'border-transparent bg-transparent',
+        scrolled ? 'border-slate-200 bg-white/90 backdrop-blur-md' : 'border-transparent bg-transparent',
       )}
     >
       <div className="shell flex h-16 items-center justify-between gap-4">
         <Link to="/" className="flex items-center gap-2.5 font-semibold text-mist-100" aria-label="Inicio">
           <span
-            className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-react-400 to-violet-accent text-sm font-bold text-ink-950"
+            className="grid size-9 place-items-center rounded-xl bg-slate-900 text-sm font-bold text-white"
             aria-hidden="true"
           >
             JJ
@@ -66,7 +57,7 @@ export function Header() {
               className={({ isActive }) =>
                 cx(
                   'rounded-lg px-3 py-2 text-sm font-medium transition',
-                  isActive ? 'bg-white/8 text-mist-100' : 'text-mist-400 hover:bg-white/6 hover:text-mist-100',
+                  isActive ? 'bg-slate-100 text-slate-900' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900',
                 )
               }
             >
@@ -85,26 +76,14 @@ export function Header() {
           >
             {locale === 'es' ? 'EN' : 'ES'}
           </button>
-          {isAuthenticated && user ? (
-            <>
-              <Link to="/dashboard" className="btn-ghost px-3 py-2">
-                <Avatar initials={user.initials} className="size-6 text-[0.6rem]" />
-                Dashboard
-              </Link>
-              <button type="button" className="btn-subtle px-3 py-2" onClick={handleLogout}>
-                {t('Salir', 'Sign out')}
-              </button>
-            </>
-          ) : (
-            <>
-              <Link to="/login" className="btn-subtle px-3 py-2">
-                {t('Acceder', 'Sign in')}
-              </Link>
-              <Link to="/precios" className="btn-primary">
-                {t('Suscribirme', 'Subscribe')}
-              </Link>
-            </>
-          )}
+          <a
+            href="https://www.upwork.com/freelancers/~01baaaf5ea00d70988"
+            target="_blank"
+            rel="noreferrer noopener"
+            className="btn-primary"
+          >
+            Upwork
+          </a>
         </div>
 
         <button
@@ -120,7 +99,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div id="mobile-nav" className="border-t border-white/10 bg-ink-950/95 backdrop-blur-lg lg:hidden">
+        <div id="mobile-nav" className="border-t border-slate-200 bg-white/95 backdrop-blur-lg lg:hidden">
           <nav className="shell flex flex-col gap-1 py-4" aria-label="Navegación móvil">
             {navigation.map((item) => (
               <NavLink
@@ -130,7 +109,7 @@ export function Header() {
                 className={({ isActive }) =>
                   cx(
                     'rounded-lg px-3 py-2.5 text-sm font-medium',
-                    isActive ? 'bg-white/8 text-mist-100' : 'text-mist-400',
+                    isActive ? 'bg-slate-100 text-slate-900' : 'text-slate-600',
                   )
                 }
               >
@@ -138,7 +117,7 @@ export function Header() {
               </NavLink>
             ))}
 
-            <div className="mt-3 flex flex-col gap-2 border-t border-white/10 pt-4">
+            <div className="mt-3 flex flex-col gap-2 border-t border-slate-200 pt-4">
               <button
                 type="button"
                 onClick={toggleLocale}
@@ -146,25 +125,14 @@ export function Header() {
               >
                 {locale === 'es' ? 'Switch to English (EN)' : 'Cambiar a Español (ES)'}
               </button>
-              {isAuthenticated && user ? (
-                <>
-                  <Link to="/dashboard" className="btn-primary">
-                    {t('Ir a mi dashboard', 'Go to dashboard')}
-                  </Link>
-                  <button type="button" className="btn-ghost" onClick={handleLogout}>
-                    {t('Cerrar sesión', 'Sign out')}
-                  </button>
-                </>
-              ) : (
-                <>
-                  <Link to="/login" className="btn-ghost">
-                    {t('Acceder', 'Sign in')}
-                  </Link>
-                  <Link to="/precios" className="btn-primary">
-                    {t('Ver planes', 'View plans')}
-                  </Link>
-                </>
-              )}
+              <a
+                href="https://www.upwork.com/freelancers/~01baaaf5ea00d70988"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="btn-primary"
+              >
+                Upwork
+              </a>
             </div>
           </nav>
         </div>

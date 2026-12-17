@@ -75,7 +75,7 @@ export function AboutPage() {
       </section>
 
       {/* ------------------------------ Skills ------------------------------ */}
-      <section className="border-y border-white/8 bg-white/[0.02] py-20">
+      <section className="border-y border-slate-200 bg-slate-50/60 py-20">
         <div className="shell">
           <SectionHeading
             eyebrow="Stack"
@@ -110,7 +110,7 @@ export function AboutPage() {
 
         <ol className="mt-12 space-y-8">
           {profile.experience.map((job) => (
-            <li key={job.id} className="relative border-l border-white/10 pl-8">
+            <li key={job.id} className="relative border-l border-slate-200 pl-8">
               <span
                 className="absolute top-1.5 -left-[7px] size-3.5 rounded-full border-2 border-ink-950 bg-react-400"
                 aria-hidden="true"
@@ -144,14 +144,14 @@ export function AboutPage() {
       </section>
 
       {/* --------------------------- Testimonios ---------------------------- */}
-      <section className="border-y border-white/8 bg-white/[0.02] py-20">
+      <section className="border-y border-slate-200 bg-slate-50/60 py-20">
         <div className="shell">
           <SectionHeading eyebrow="Referencias" title="Quienes han trabajado conmigo" align="center" />
           <ul className="mt-12 grid gap-6 lg:grid-cols-3">
             {profile.testimonials.map((testimonial) => (
               <li key={testimonial.id} className="surface flex flex-col p-6">
                 <p className="flex-1 text-sm leading-7 text-mist-300 italic">“{testimonial.quote}”</p>
-                <div className="mt-6 flex items-center gap-3 border-t border-white/8 pt-5">
+                <div className="mt-6 flex items-center gap-3 border-t border-slate-200 pt-5">
                   <Avatar initials={testimonial.avatarInitials} />
                   <div>
                     <p className="text-sm font-semibold text-mist-100">{testimonial.author}</p>

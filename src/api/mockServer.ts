@@ -102,21 +102,6 @@ function requireUser(ctx: HandlerContext): User {
   return ctx.user;
 }
 
-/** Recorta el markdown de un tutorial premium dejando sólo la introducción. */
-function previewOf(markdown: string): string {
-  const lines = markdown.split('\n');
-  const headlines: number[] = [];
-  lines.forEach((line, index) => {
-    if (/^##\s/.test(line)) headlines.push(index);
-  });
-
-  const nextSection = headlines.length > 1 ? (headlines[1] ?? lines.length) : lines.length;
-  const cut = Math.min(nextSection, 34);
-  const excerpt = lines.slice(0, cut).join('\n').trim();
-
-  return `${excerpt}\n\n---\n\n> Este tutorial es **premium**. Suscríbete al plan Pro para leer el resto, descargar el código fuente y acceder al repositorio completo.`;
-}
-
 function findUserFromHeaders(headers: Record<string, string>): User | null {
   const raw = headers.authorization ?? headers.Authorization;
   if (!raw?.startsWith('Bearer ')) return null;
@@ -279,15 +264,10 @@ route('GET', '/tutorials/:slug', (ctx) => {
   const tutorial = tutorials.find((item) => item.slug === ctx.params.slug);
   if (!tutorial) throw ApiError.notFound('Ese tutorial no existe.');
 
-  const userPlan: PlanId = ctx.user?.subscription.plan ?? 'free';
-  const needs: PlanId = tutorial.premium ? 'pro' : 'free';
-  const locked = tutorial.premium && rank(userPlan) < rank(needs);
-
   const detail: TutorialDetail = {
     ...stripBody(tutorial),
-    body: locked ? previewOf(tutorial.body) : tutorial.body,
-    locked,
-    requiredPlan: locked ? needs : undefined,
+    body: tutorial.body,
+    locked: false,
   };
   return detail;
 });

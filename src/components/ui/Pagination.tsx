@@ -41,7 +41,7 @@ export function Pagination({ page, total, pageSize, onChange }: PaginationProps)
               'min-w-10 rounded-xl px-3 py-2 text-sm font-semibold transition',
               item === page
                 ? 'bg-react-400 text-ink-950'
-                : 'border border-white/10 text-mist-300 hover:border-white/25 hover:text-mist-100',
+                : 'border border-slate-200 text-slate-600 hover:border-slate-300 hover:text-slate-900',
             )}
           >
             {item}
