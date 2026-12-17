@@ -1,13 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#61dafb" />
-      <stop offset="100%" stop-color="#a855f7" />
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#0b1020" />
-  <ellipse cx="32" cy="32" rx="22" ry="9" fill="none" stroke="url(#g)" stroke-width="3" />
-  <ellipse cx="32" cy="32" rx="22" ry="9" fill="none" stroke="url(#g)" stroke-width="3" transform="rotate(60 32 32)" />
-  <ellipse cx="32" cy="32" rx="22" ry="9" fill="none" stroke="url(#g)" stroke-width="3" transform="rotate(120 32 32)" />
-  <circle cx="32" cy="32" r="4" fill="#61dafb" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0F172A"/>
+  <!-- First J -->
+  <path d="M26 17V37C26 42.5 22.5 46 17 46C14.8 46 13 45.4 11.5 44.3" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Second J -->
+  <path d="M44 17V37C44 42.5 40.5 46 35 46C32.8 46 31 45.4 29.5 44.3" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Restrained teal accent dot -->
+  <circle cx="48.5" cy="18.5" r="3.2" fill="#14B8A6"/>
 </svg>

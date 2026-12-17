@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#FAFAFA"/>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#E2E8F0"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <!-- Top Brand Lockup -->
+  <rect x="80" y="72" width="56" height="56" rx="13" fill="#0F172A"/>
+  <path d="M103 87V105.5C103 110.3 99.9 113.3 95.1 113.3C93.1 113.3 91.6 112.8 90.3 111.8" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+  <path d="M118.5 87V105.5C118.5 110.3 115.4 113.3 110.6 113.3C108.6 113.3 107.1 112.8 105.8 111.8" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+  <circle cx="122.5" cy="88.5" r="2.8" fill="#14B8A6"/>
+
+  <text x="154" y="96" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="28" font-weight="700">Jonathan Jaimes</text>
+  <text x="154" y="122" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="14">https://jonathanjaimes.vercel.app</text>
+
+  <line x1="80" y1="158" x2="1520" y2="158" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Main Browser Frame Mockup -->
+  <rect x="80" y="192" width="1440" height="630" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Browser Top Bar -->
+  <line x1="80" y1="244" x2="1520" y2="244" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="116" cy="218" r="5.5" fill="#CBD5E1"/>
+  <circle cx="136" cy="218" r="5.5" fill="#CBD5E1"/>
+  <circle cx="156" cy="218" r="5.5" fill="#CBD5E1"/>
+  <rect x="520" y="203" width="560" height="30" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="800" y="223" fill="#475569" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">jonathanjaimes.vercel.app/?lang=en</text>
+
+  <!-- Hero Content Inside Browser -->
+  <text x="140" y="308" fill="#0F766E" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">AVAILABLE FOR FREELANCE · 30+ HRS/WEEK</text>
+  <text x="140" y="362" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="40" font-weight="700">I build mobile &amp; web apps</text>
+  <text x="140" y="410" fill="#0F766E" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="40" font-weight="700">that scale in production.</text>
+  <text x="140" y="456" fill="#475569" font-family="-apple-system, sans-serif" font-size="18">5+ years · React.js · React Native · TypeScript · Android Bridges · Jest</text>
+
+  <!-- Code Window Inside Browser -->
+  <rect x="920" y="284" width="540" height="220" rx="10" fill="#0F172A"/>
+  <text x="952" y="324" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="14">// Architecture &amp; Stack</text>
+  <text x="952" y="356" fill="#E2E8F0" font-family="ui-monospace, Menlo, monospace" font-size="14">React 19 + TypeScript (strict)</text>
+  <text x="952" y="384" fill="#E2E8F0" font-family="ui-monospace, Menlo, monospace" font-size="14">Vite 6 + Tailwind CSS v4 + React Router 7</text>
+  <text x="952" y="412" fill="#14B8A6" font-family="ui-monospace, Menlo, monospace" font-size="14">Vitest + Testing Library (16/16 passing)</text>
+  <text x="952" y="440" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="14">EN / ES Bilingual · Vercel Production</text>
+
+  <!-- 3 Case Study Cards Preview -->
+  <rect x="140" y="546" width="410" height="230" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="140" y="546" width="410" height="104" rx="10" fill="#F8FAFC"/>
+  <line x1="140" y1="650" x2="550" y2="650" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="166" y="604" fill="#0F766E" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">CASE STUDY 01</text>
+  <text x="166" y="688" fill="#0F172A" font-family="-apple-system, sans-serif" font-size="18" font-weight="700">Wompi — Fintech Web &amp; Mobile</text>
+  <text x="166" y="718" fill="#475569" font-family="-apple-system, sans-serif" font-size="14">React · Next.js · Vue.js · AWS · Jest</text>
+  <text x="166" y="750" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="12">NDA-Safe Architecture Summary</text>
+
+  <rect x="595" y="546" width="410" height="230" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="595" y="546" width="410" height="104" rx="10" fill="#F8FAFC"/>
+  <line x1="595" y1="650" x2="1005" y2="650" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="621" y="604" fill="#1D4ED8" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">CASE STUDY 02</text>
+  <text x="621" y="688" fill="#0F172A" font-family="-apple-system, sans-serif" font-size="18" font-weight="700">Kumo Soft — Native Android Bridge</text>
+  <text x="621" y="718" fill="#475569" font-family="-apple-system, sans-serif" font-size="14">React Native · Kotlin/Java · -30% render</text>
+  <text x="621" y="750" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="12">75% Jest Unit Test Coverage</text>
+
+  <rect x="1050" y="546" width="410" height="230" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1050" y="546" width="410" height="104" rx="10" fill="#F8FAFC"/>
+  <line x1="1050" y1="650" x2="1460" y2="650" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="1076" y="604" fill="#B45309" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">CASE STUDY 03</text>
+  <text x="1076" y="688" fill="#0F172A" font-family="-apple-system, sans-serif" font-size="18" font-weight="700">Tecclas, inc — Pulsof Platform</text>
+  <text x="1076" y="718" fill="#475569" font-family="-apple-system, sans-serif" font-size="14">Frontend Lead · React · Redux · Jest CI</text>
+  <text x="1076" y="750" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="12">Modular SOLID Architecture</text>
+
+  <!-- Footer -->
+  <text x="80" y="886" fill="#0F172A" font-family="-apple-system, sans-serif" font-size="18" font-weight="600">Live Web Portfolio · Built with React 19, TypeScript, Vite &amp; Vitest</text>
+  <text x="1520" y="886" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="end">github.com/jonathanjaimes/jonathan-dev-portfolio</text>
+</svg>

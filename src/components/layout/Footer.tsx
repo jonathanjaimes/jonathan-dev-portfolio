@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Logo } from '@/components/ui/Logo';
 import { profile } from '@/data/profile';
 import { useLocale } from '@/features/i18n/LocaleContext';
 
@@ -17,14 +18,8 @@ export function Footer() {
     <footer className="mt-24 border-t border-slate-200 bg-slate-50/70">
       <div className="shell grid gap-10 py-14 md:grid-cols-[1.5fr_1fr_1fr]">
         <div>
-          <Link to="/" className="flex items-center gap-2.5 font-semibold text-mist-100">
-            <span
-              className="grid size-9 place-items-center rounded-xl bg-slate-900 text-sm font-bold text-white"
-              aria-hidden="true"
-            >
-              JJ
-            </span>
-            jonathan<span className="text-react-400">.</span>dev
+          <Link to="/" className="inline-flex items-center">
+            <Logo showSubtitle />
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-6 text-mist-400">
             {t(

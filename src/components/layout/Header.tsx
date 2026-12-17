@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { cx } from '@/lib/cx';
+import { Logo } from '@/components/ui/Logo';
 import { useLocale } from '@/features/i18n/LocaleContext';
 
 const navigation = [
@@ -36,16 +37,8 @@ export function Header() {
       )}
     >
       <div className="shell flex h-16 items-center justify-between gap-4">
-        <Link to="/" className="flex items-center gap-2.5 font-semibold text-mist-100" aria-label="Inicio">
-          <span
-            className="grid size-9 place-items-center rounded-xl bg-slate-900 text-sm font-bold text-white"
-            aria-hidden="true"
-          >
-            JJ
-          </span>
-          <span className="hidden text-sm sm:block">
-            jonathan<span className="text-react-400">.</span>dev
-          </span>
+        <Link to="/" className="flex items-center" aria-label="Jonathan Jaimes — Inicio">
+          <Logo />
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Navegación principal">
