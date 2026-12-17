@@ -10,24 +10,23 @@ interface CoverProps {
 }
 
 /**
- * Portada generada con un gradiente CSS.
- * Decisión deliberada: el sitio no depende de imágenes externas ni de un CDN.
+ * Portada minimalista basada en imágenes limpias (diagramas o esquemas técnicos)
+ * sobre fondo neutro, sin degradados de color ni iconos emoji.
  */
-export function Cover({ cover, className, iconClassName, decorative = true }: CoverProps) {
+export function Cover({ cover, className, decorative = true }: CoverProps) {
+  const src = cover.image ?? '/covers/code-module.svg';
+
   return (
     <div
-      className={cx('cover', className)}
-      style={{ backgroundImage: `linear-gradient(135deg, ${cover.from}, ${cover.to})` }}
+      className={cx('cover border-b border-slate-200 bg-slate-50', className)}
       aria-hidden={decorative || undefined}
     >
-      <div className="cover-grid" />
-      <div
-        className="absolute inset-0"
-        style={{ background: 'radial-gradient(120% 90% at 50% 120%, rgba(5,8,15,0.72), transparent 60%)' }}
+      <img
+        src={src}
+        alt={decorative ? '' : (cover.alt ?? '')}
+        className="h-full w-full object-cover"
+        loading="lazy"
       />
-      <span className={cx('relative select-none drop-shadow-lg', iconClassName ?? 'text-5xl')}>
-        {cover.icon}
-      </span>
     </div>
   );
 }

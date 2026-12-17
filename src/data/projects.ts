@@ -12,7 +12,7 @@ export const projects: Project[] = [
     tagline: 'Plataforma web y móvil escalable integrada con servicios AWS',
     description:
       'Desarrollo de flujos críticos fintech en React, Next.js, Vue.js y React Native, integrados con AWS y respaldados por pruebas unitarias.',
-    cover: { from: '#10b981', to: '#0ea5e9', icon: '💳' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/upwork-portfolio/wompi-architecture.png', alt: 'Wompi Architecture Diagram' },
     stack: ['React.js', 'Next.js', 'Vue.js', 'React Native', 'TypeScript', 'AWS', 'Jest'],
     platforms: ['web', 'ios', 'android'],
     metrics: [
@@ -55,7 +55,7 @@ Este caso demuestra capacidad real para tomar **plataformas web React/Next.js o 
     tagline: 'React Native optimizado con puente nativo Kotlin/Java y 75% de cobertura Jest',
     description:
       'Refactorización de app React Native con Hooks y TypeScript estricto, optimización de FlatList/memoización y módulo nativo Android.',
-    cover: { from: '#6366f1', to: '#22d3ee', icon: '📱' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/upwork-portfolio/kumo-native-bridge.png', alt: 'Kumo Native Bridge Diagram' },
     stack: ['React Native', 'TypeScript', 'Kotlin / Java', 'React Query', 'Formik', 'Jest'],
     platforms: ['ios', 'android'],
     metrics: [
@@ -95,7 +95,7 @@ La aplicación móvil presentaba cuellos de botella en listas largas, errores ev
     tagline: 'Liderazgo frontend en plataforma de gestión de recompensas con React y Jest',
     description:
       'Sistema web de gestión de recompensas liderado desde el frontend con arquitectura modular en React, Redux y flujos de testing en Jest.',
-    cover: { from: '#f59e0b', to: '#ec4899', icon: '🏆' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/upwork-portfolio/pulsof-architecture.png', alt: 'Pulsof Architecture Diagram' },
     stack: ['React.js', 'TypeScript', 'Redux', 'RESTful API', 'Jest'],
     platforms: ['web'],
     metrics: [
@@ -128,7 +128,7 @@ La aplicación móvil presentaba cuellos de botella en listas largas, errores ev
     tagline: 'App de micromovilidad con 1.2M de usuarios activos',
     description:
       'App de alquiler de patinetes y bicicletas eléctricas. Mapa en tiempo real, desbloqueo por QR y pagos integrados.',
-    cover: { from: '#22d3ee', to: '#3b82f6', icon: '🛴' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/mobile-wireframe.svg', alt: 'Pulse Mobility App' },
     stack: ['React Native', 'TypeScript', 'Reanimated 3', 'TanStack Query', 'MMKV', 'Mapbox'],
     platforms: ['ios', 'android'],
     metrics: [
@@ -216,7 +216,7 @@ El mayor error de la versión anterior no fue técnico, fue de **modelado**: tra
     tagline: 'Finanzas personales offline-first con cifrado local',
     description:
       'App de finanzas personales que funciona sin conexión. Toda la información se guarda cifrada en el dispositivo.',
-    cover: { from: '#a855f7', to: '#ec4899', icon: '💳' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/fintech-chart.svg', alt: 'Tally Finance App' },
     stack: ['React Native', 'Expo', 'SQLite', 'Drizzle ORM', 'Zustand', 'SQLCipher'],
     platforms: ['ios', 'android'],
     metrics: [
@@ -284,7 +284,7 @@ La base de datos se abre con **SQLCipher** y la clave se guarda en el Keychain/K
     tagline: 'Sistema de diseño móvil usado por 9 productos',
     description:
       'Librería de componentes accesibles y tematizables, con documentación viva y tests de regresión visual.',
-    cover: { from: '#f59e0b', to: '#ef4444', icon: '🎨' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/design-tokens.svg', alt: 'Atlas Mobile Design System' },
     stack: ['React Native', 'TypeScript', 'Storybook', 'Reanimated 3', 'Detox'],
     platforms: ['ios', 'android', 'web'],
     metrics: [
@@ -352,7 +352,7 @@ Storybook con el renderer de React Native más el modo web, de forma que diseño
     tagline: 'App de streaming para Smart TV y móvil con un solo código',
     description:
       'Cliente de vídeo para Android TV, tvOS y móvil, con reproducción adaptativa y control remoto por D-pad.',
-    cover: { from: '#14b8a6', to: '#6366f1', icon: '📺' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/tv-layout.svg', alt: 'Orbit TV Interface' },
     stack: ['React Native', 'react-native-tvos', 'ExoPlayer', 'AVPlayer', 'GraphQL'],
     platforms: ['tv', 'ios', 'android'],
     metrics: [
@@ -421,7 +421,7 @@ Métricas de *startup time* y *rebuffering* enviadas a un colector propio, con u
     tagline: 'App de campo offline para instaladores solares',
     description:
       'Herramienta para técnicos en cubiertas sin cobertura: checklist, fotos, firmas y sincronización diferida.',
-    cover: { from: '#84cc16', to: '#0ea5e9', icon: '☀️' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/mobile-wireframe.svg', alt: 'Helios Field App' },
     stack: ['React Native', 'Expo', 'WatermelonDB', 'Vision Camera', 'Zustand'],
     platforms: ['ios', 'android'],
     metrics: [
@@ -478,7 +478,7 @@ Detalle poco glamuroso pero decisivo: los técnicos llevan guantes. Botones de 6
     tagline: 'SDK de analítica ligero escrito como TurboModule',
     description:
       'SDK de eventos con batching en disco, muestreo configurable y menos de 40 kB en el bundle final.',
-    cover: { from: '#f472b6', to: '#8b5cf6', icon: '📊' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/fintech-chart.svg', alt: 'Lumen Analytics SDK' },
     stack: ['TypeScript', 'TurboModules', 'Kotlin', 'Swift', 'JSI'],
     platforms: ['ios', 'android'],
     metrics: [

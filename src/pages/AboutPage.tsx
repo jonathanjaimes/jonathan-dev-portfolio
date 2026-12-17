@@ -37,9 +37,14 @@ export function AboutPage() {
 
           <aside className="lg:sticky lg:top-24">
             <Cover
-              cover={{ from: '#61dafb', to: '#a855f7', icon: '👩‍💻' }}
-              className="h-64 w-full"
-              iconClassName="text-7xl"
+              cover={{
+                from: '#f8fafc',
+                to: '#f8fafc',
+                icon: '',
+                image: '/covers/architecture-nodes.svg',
+                alt: 'Arquitectura Frontend y React Native',
+              }}
+              className="h-64 w-full rounded-2xl border border-slate-200"
               decorative={false}
             />
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#F8FAFC"/>
+  <rect x="120" y="64" width="560" height="322" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="120" y1="112" x2="680" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="152" cy="88" r="5" fill="#CBD5E1"/>
+  <circle cx="172" cy="88" r="5" fill="#CBD5E1"/>
+  <circle cx="192" cy="88" r="5" fill="#CBD5E1"/>
+  <rect x="220" y="83" width="120" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="156" y="142" width="140" height="10" rx="5" fill="#0F172A"/>
+  <rect x="180" y="172" width="240" height="9" rx="4.5" fill="#475569"/>
+  <rect x="180" y="200" width="320" height="9" rx="4.5" fill="#94A3B8"/>
+  <rect x="180" y="228" width="200" height="9" rx="4.5" fill="#475569"/>
+  <rect x="156" y="258" width="90" height="10" rx="5" fill="#0F172A"/>
+  <rect x="180" y="288" width="280" height="9" rx="4.5" fill="#94A3B8"/>
+  <rect x="156" y="320" width="170" height="9" rx="4.5" fill="#CBD5E1"/>
+</svg>

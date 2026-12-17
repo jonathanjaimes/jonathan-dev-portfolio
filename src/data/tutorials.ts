@@ -7,7 +7,7 @@ export const tutorials: Tutorial[] = [
     title: 'Reanimated 3: gestos de arrastre a 60 fps sin tocar el hilo de JS',
     excerpt:
       'Construye un carrusel arrastrable con worklets, snap points y física de muelle. Medimos el coste real de cada enfoque.',
-    cover: { from: '#61dafb', to: '#3b82f6', icon: '👆' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/mobile-wireframe.svg', alt: 'Reanimated 3 gestures' },
     level: 'intermedio',
     durationMin: 34,
     tags: ['Reanimated', 'Animaciones', 'Rendimiento'],
@@ -115,7 +115,7 @@ Añade paginación infinita reciclando posiciones: cuando \`index > items.length
     title: 'FlashList vs FlatList: cuándo cambiar y cuándo no',
     excerpt:
       'Benchmark reproducible con 10.000 items, imágenes y celdas altas. Incluye el profiler y los números en gama baja.',
-    cover: { from: '#a855f7', to: '#ec4899', icon: '⚡' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/fintech-chart.svg', alt: 'FlashList vs FlatList' },
     level: 'intermedio',
     durationMin: 22,
     tags: ['Rendimiento', 'Listas'],
@@ -203,7 +203,7 @@ Fíjate en la última fila: **con listas cortas FlashList arranca más tarde**. 
     title: 'Tu primer TurboModule desde cero (Kotlin + Swift)',
     excerpt:
       'Escribe código nativo invocable desde JS de forma síncrona, con tipos generados por Codegen y tests en Jest.',
-    cover: { from: '#14b8a6', to: '#0ea5e9', icon: '🔧' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/code-module.svg', alt: 'TurboModule Kotlin & Swift' },
     level: 'avanzado',
     durationMin: 58,
     tags: ['New Architecture', 'Nativo', 'TurboModules'],
@@ -345,7 +345,7 @@ test('baja la fidelidad con calor severo', () => {
     title: 'E2E sin sufrimiento: Maestro para flujos críticos',
     excerpt:
       'Configura tests de extremo a extremo legibles en YAML, estables en CI y útiles el primer día.',
-    cover: { from: '#f59e0b', to: '#ef4444', icon: '🧪' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/architecture-nodes.svg', alt: 'Testing E2E Maestro' },
     level: 'intermedio',
     durationMin: 41,
     tags: ['Testing', 'CI/CD', 'Maestro'],
@@ -423,7 +423,7 @@ En mi experiencia, una suite de 5 flujos E2E más 200 tests de integración dete
     title: 'Actualizaciones OTA seguras: canales, rollback y feature flags',
     excerpt:
       'Publica sin revisión de la store sin romper a tus usuarios. Estrategia de canales, versionado y kill switch.',
-    cover: { from: '#84cc16', to: '#22c55e', icon: '🚀' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/architecture-nodes.svg', alt: 'OTA Updates' },
     level: 'avanzado',
     durationMin: 37,
     tags: ['Expo EAS', 'CI/CD', 'Release'],
@@ -510,7 +510,7 @@ Antes de promocionar comprueba, en este orden:
     title: 'Monorepo con Expo: app móvil, web y paquete compartido',
     excerpt:
       'Estructura con pnpm workspaces, TypeScript project references y publicación de paquetes internos sin publicar en npm.',
-    cover: { from: '#6366f1', to: '#8b5cf6', icon: '📦' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/design-tokens.svg', alt: 'Monorepo Expo' },
     level: 'avanzado',
     durationMin: 46,
     tags: ['Monorepo', 'Expo', 'Tooling'],

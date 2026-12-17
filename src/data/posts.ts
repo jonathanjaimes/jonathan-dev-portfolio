@@ -7,7 +7,7 @@ export const posts: Post[] = [
     title: 'React Native no necesita parecer nativo, necesita parecer rápido',
     excerpt:
       'La vieja discusión sobre "si se nota que es React Native" mide lo que no importa. Lo que el usuario percibe es latencia.',
-    cover: { from: '#61dafb', to: '#8b5cf6', icon: '🧠' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/mobile-wireframe.svg', alt: 'React Native performance' },
     tags: ['Opinión', 'Rendimiento', 'Producto'],
     publishedAt: '2025-05-21',
     readingMin: 7,
@@ -67,7 +67,7 @@ Casi siempre, cuando alguien se queja del framework, el problema real está en u
     title: 'Cómo estructuro las carpetas de un proyecto React Native en 2025',
     excerpt:
       'Feature-first, no type-first. Por qué "components/", "hooks/" y "utils/" dejan de funcionar a partir del mes tres.',
-    cover: { from: '#f59e0b', to: '#ef4444', icon: '🗂️' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/architecture-nodes.svg', alt: 'React Native folder structure' },
     tags: ['Arquitectura', 'Buenas prácticas'],
     publishedAt: '2025-04-02',
     readingMin: 9,
@@ -181,7 +181,7 @@ Una feature por sprint, sin ramas gigantes, sin *big bang*.`,
     title: 'Por qué dejé de meter todo en Redux (y qué uso ahora)',
     excerpt:
       'El 80% de lo que guardábamos en el store era caché de servidor. Moverlo a TanStack Query eliminó 4.000 líneas.',
-    cover: { from: '#ec4899', to: '#8b5cf6', icon: '🔄' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/code-module.svg', alt: 'State management in React' },
     tags: ['Estado', 'Redux', 'TanStack Query'],
     publishedAt: '2025-03-05',
     readingMin: 8,
@@ -276,7 +276,7 @@ La pregunta no es "¿qué librería de estado uso?". Es "¿este dato tiene un du
     title: 'Cómo entrevisto a desarrolladores móviles (y por qué no pido algoritmos)',
     excerpt:
       'Un proceso de 4 horas que evalúa lo que realmente se hace en el trabajo: depurar, decidir y comunicar.',
-    cover: { from: '#22d3ee', to: '#14b8a6', icon: '🎤' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/code-module.svg', alt: 'Mobile technical interviews' },
     tags: ['Carrera', 'Equipo', 'Entrevistas'],
     publishedAt: '2025-01-19',
     readingMin: 6,
@@ -338,7 +338,7 @@ Practica contar tus decisiones en voz alta. Prepara tres historias: un bug difí
     title: 'La accesibilidad móvil es deuda técnica que nadie pone en el backlog',
     excerpt:
       'Un 15% de tus usuarios tiene alguna discapacidad. Ignorarlo no es un descuido estético, es excluir clientes.',
-    cover: { from: '#8b5cf6', to: '#3b82f6', icon: '♿' },
+    cover: { from: '#f8fafc', to: '#f8fafc', icon: '', image: '/covers/design-tokens.svg', alt: 'Mobile accessibility' },
     tags: ['Accesibilidad', 'Calidad', 'Producto'],
     publishedAt: '2024-11-28',
     readingMin: 7,

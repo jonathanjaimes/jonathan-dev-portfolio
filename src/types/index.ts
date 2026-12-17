@@ -5,11 +5,13 @@
 
 export type ID = string;
 
-/** Portada generada por CSS: evita depender de imágenes externas. */
+/** Portada de tarjetas y detalles: usa imágenes limpias sin fondos de color. */
 export interface Cover {
   from: string;
   to: string;
   icon: string;
+  image?: string;
+  alt?: string;
 }
 
 export type Platform = 'ios' | 'android' | 'web' | 'tv' | 'watch';
